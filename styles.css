@@ -288,6 +288,19 @@ body {
   color: var(--accent);
 }
 
+.btn-github {
+  background: #7f1d1d;
+  color: #ffe4e6;
+  border-color: #b91c1c;
+}
+
+.btn-github:hover {
+  background: #991b1b;
+  border-color: #ef4444;
+  color: #fff1f2;
+  transform: translateY(-1px);
+}
+
 /* Sections */
 
 .section {
